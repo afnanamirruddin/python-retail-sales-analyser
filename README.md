@@ -1,9 +1,9 @@
 # Retail sales analyser
 
-[![tests](https://github.com/afnanamirruddin/python-retail-sales-analyser/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-retail-sales-analyser/actions/workflows/tests.yml)
-[![Open bookstore_sales_tracker.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-retail-sales-analyser/blob/main/bookstore_sales_tracker.ipynb)
-[![Open cafe_sales_analyser.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-retail-sales-analyser/blob/main/cafe_sales_analyser.ipynb)
-[![Open daily_sales_report.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-retail-sales-analyser/blob/main/daily_sales_report.ipynb)
+[![tests](https://github.com/byafnan/python-retail-sales-analyser/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-retail-sales-analyser/actions/workflows/tests.yml)
+[![Open bookstore_sales_tracker.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-retail-sales-analyser/blob/main/bookstore_sales_tracker.ipynb)
+[![Open cafe_sales_analyser.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-retail-sales-analyser/blob/main/cafe_sales_analyser.ipynb)
+[![Open daily_sales_report.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-retail-sales-analyser/blob/main/daily_sales_report.ipynb)
 
 Three short sales reports for small campus shops. Each one shows a different way to hold and process data in Python: tuples with nested lists, parallel lists with user-defined functions, and a list loaded from a text file.
 
